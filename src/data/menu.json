@@ -1,0 +1,121 @@
+{
+  "bar": {
+    "name": "Amnésia",
+    "themeColor": "#00FF9C"
+  },
+
+  "categories": [
+    {
+      "id": "drinks",
+      "label": "Drinks",
+      "items": [
+        {
+          "id": "mojito",
+          "name": "Mojito",
+          "ingredients": ["Rum branco", "Hortelã", "Limão", "Açúcar", "Água com gás"],
+          "price": 29,
+          "image": "https://i.imgur.com/Bell8pd.png",
+          "promo": true,
+          "promoText": "2 por 1 até 23:00",
+          "promoEndsAt": "2025-12-31T23:00:00"
+        },
+        {
+          "id": "cuba-libre",
+          "name": "Cuba Libre",
+          "ingredients": ["Rum", "Coca-Cola", "Limão"],
+          "price": 27,
+          "image": "https://i.imgur.com/kta5qjj.png",
+          "promo": false
+        },
+        {
+          "id": "sex-on-the-beach",
+          "name": "Sex on the Beach",
+          "ingredients": ["Vodka", "Licor de pêssego", "Suco de laranja", "Grenadine"],
+          "price": 31,
+          "image": "https://i.imgur.com/ePb2MAf.png",
+          "promo": false
+        }
+      ]
+    },
+
+    {
+      "id": "cervejas",
+      "label": "Cervejas",
+      "items": [
+        {
+          "id": "budweiser",
+          "name": "Budweiser",
+          "size": "Long Neck 330ml",
+          "price": 14,
+          "image": "https://i.imgur.com/O9a9akN.png"
+        },
+        {
+          "id": "heineken",
+          "name": "Heineken",
+          "size": "Lata 350ml",
+          "price": 16,
+          "image": "https://i.imgur.com/kIMQiTH.png"
+        }
+      ]
+    },
+
+    {
+      "id": "bebidas",
+      "label": "Bebidas",
+      "items": [
+        {
+          "id": "coca-lata",
+          "name": "Coca-Cola",
+          "size": "Lata 350ml",
+          "price": 8,
+          "image": "https://thumbs.dreamstime.com/b/lata-de-coca-cola-em-uma-mesa-cima-da-madeira-213980033.jpg"
+        },
+        {
+          "id": "coca-vidro",
+          "name": "Coca-Cola",
+          "size": "Garrafa de vidro 290ml",
+          "price": 10,
+          "image": "https://i.imgur.com/ISTNZnZ.png"
+        },
+        {
+          "id": "agua",
+          "name": "Água mineral",
+          "size": "Garrafa 500ml",
+          "price": 6,
+          "image": "https://image.freepik.com/fotos-gratis/conjunto-de-mesa-servida-de-garrafa-de-agua-mineral-e-copo_127657-17301.jpg"
+        }
+      ]
+    },
+
+    {
+      "id": "lanches",
+      "label": "Lanches",
+      "items": [
+        {
+          "id": "x-salada",
+          "name": "X-Salada",
+          "ingredients": [
+            "Pão",
+            "Hambúrguer",
+            "Queijo",
+            "Alface",
+            "Tomate",
+            "Maionese"
+          ],
+          "price": 26,
+          "image": "https://www.sabornamesa.com.br/media/k2/items/cache/b4cd45b9dcdf28778c9b938159445747_L.jpg"
+        },
+        {
+          "id": "batata-rustica",
+          "name": "Batata rústica",
+          "sizes": [
+            { "label": "Individual", "price": 18 },
+            { "label": "Média", "price": 24 },
+            { "label": "Grande", "price": 30 }
+          ],
+          "image": "https://i.imgur.com/SIuW5UO.png"
+        }
+      ]
+    }
+  ]
+}

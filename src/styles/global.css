@@ -1,0 +1,214 @@
+:root {
+    --bg: #0b0b0f;
+    --text: #e5e5e5;
+    --muted: #9ca3af;
+    --neon: #00ff9c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    padding-top: 24px;
+}
+
+.app {
+    width: 100%;
+    max-width: 480px;
+    padding: 16px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.neon-title {
+    font-size: 2.2rem;
+    letter-spacing: 0.2em;
+    color: var(--neon);
+    text-shadow:
+        0 0 6px rgba(0, 255, 156, 0.6),
+        0 0 16px rgba(0, 255, 156, 0.4);
+}
+
+.category-nav {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.category-btn {
+    background: transparent;
+    border: 1px solid #1f2933;
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.category-btn.active {
+    color: var(--neon);
+    border-color: var(--neon);
+    box-shadow: 0 0 8px rgba(0, 255, 156, 0.4);
+}
+
+.menu-section {
+    display: grid;
+    gap: 16px;
+}
+
+.promo-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: var(--neon);
+    color: #000;
+    font-size: 0.65rem;
+    padding: 4px 6px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 255, 156, 0.6);
+    animation: badgeGlow 2.5s ease-in-out infinite;
+}
+
+.promo-badge span {
+    display: block;
+    font-size: 0.55rem;
+}
+
+.promo-timer {
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--neon);
+    text-shadow: 0 0 6px rgba(0, 255, 156, 0.6);
+}
+
+.menu-card.promo {
+    border: 1px solid var(--neon);
+    box-shadow: 0 0 12px rgba(0, 255, 156, 0.4);
+    animation: promoPulse 3.5s ease-in-out infinite;
+}
+
+.menu-card {
+    background: #111118;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.image-wrapper {
+  position: relative;
+  height: 180px;
+  background: #000;
+  padding: 4px;
+  overflow: hidden;
+}
+
+.image-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  background-image: var(--bg-img);
+  background-size: cover;
+  background-position: center;
+  filter: blur(14px);
+  opacity: 0.45;
+  transform: scale(1.1);
+}
+
+.image-wrapper img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  z-index: 1;
+}
+
+
+.menu-info {
+    padding: 12px;
+}
+
+.item-name {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.item-name.neon {
+    color: var(--neon);
+    text-shadow: 0 0 8px rgba(0, 255, 156, 0.6);
+}
+
+.ingredients,
+.size {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.price {
+    margin-top: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 0 6px rgba(0, 255, 156, 0.25);
+}
+
+.shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg,
+            transparent 30%,
+            rgba(255, 255, 255, 0.35),
+            transparent 70%);
+    transform: translateX(-100%);
+    animation: shimmer 10s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    10% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+@keyframes promoPulse {
+    0% {
+        box-shadow: 0 0 8px rgba(0, 255, 156, 0.25);
+    }
+    50% {
+        box-shadow: 0 0 18px rgba(0, 255, 156, 0.6);
+    }
+    100% {
+        box-shadow: 0 0 8px rgba(0, 255, 156, 0.25);
+    }
+}
+@keyframes badgeGlow {
+    0% {
+        box-shadow: 0 0 6px rgba(0, 255, 156, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 14px rgba(0, 255, 156, 0.9);
+    }
+    100% {
+        box-shadow: 0 0 6px rgba(0, 255, 156, 0.4);
+    }
+}
